@@ -15,8 +15,8 @@ Tudo o que você gosta de assistir, num app só. ✨
 
 | Aparelho | Download |
 | --- | --- |
-| 📱 **Android / TV Box / Android TV** | [**Baixar Lumi-0.2.0.apk**](https://github.com/hypesoftware-dev/lunipublic/releases/latest/download/Lumi-0.2.0.apk) |
-| 💻 **Windows** | [**Baixar Lumi-Setup-0.2.0.exe**](https://github.com/hypesoftware-dev/lunipublic/releases/latest/download/Lumi-Setup-0.2.0.exe) |
+| 📱 **Android / TV Box / Android TV** | [**Baixar Lumi.apk**](https://github.com/hypesoftware-dev/lunipublic/releases/latest/download/Lumi.apk) |
+| 💻 **Windows** | [**Baixar Lumi-Setup.exe**](https://github.com/hypesoftware-dev/lunipublic/releases/latest/download/Lumi-Setup.exe) |
 | 🌐 **Navegador** | [**play.skynet.vision**](https://play.skynet.vision) |
 
 ---
